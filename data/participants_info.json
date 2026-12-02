@@ -1,0 +1,39 @@
+
+{
+  "participants": [
+    {
+      "participant_id": "P01",
+      "responses": {
+        "consent_given": true,
+        "age_years": 24,
+        "height_cm": 165,
+        "weight_kg": 65,
+        "weekly_physical_activity_days": 0,
+        "usual_activity_level": 0,
+        "smoking_status": true,
+        "respiratory_or_cardiac_exercise_restriction": false,
+        "recent_respiratory_symptoms": false,
+        "medication_affecting_breathing_or_heart_rate": false,
+        "sleep_hours_last_night": 6,
+        "caffeine_within_4_hours": true
+      }
+    },
+    {
+      "participant_id": "P02",
+      "responses": {
+        "consent_given": true,
+        "age_years": 24,
+        "height_cm": 160,
+        "weight_kg": 50,
+        "weekly_physical_activity_days": 3,
+        "usual_activity_level": 2,
+        "smoking_status": false,
+        "respiratory_or_cardiac_exercise_restriction": false,
+        "recent_respiratory_symptoms": false,
+        "medication_affecting_breathing_or_heart_rate": false,
+        "sleep_hours_last_night": null,
+        "caffeine_within_4_hours": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+condition,n_participants,mean_of_participant_means_bpm,sd_between_participant_means_bpm,mean_within_participant_cv_percent
+rest,2.0,18.61827027825865,7.496382089591447,8.081584241298884
+jumping_jacks,2.0,21.373740922292427,5.175209946927699,18.802044039049967
+planks,,,,
+squats,,,,
